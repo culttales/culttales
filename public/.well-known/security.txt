@@ -1,0 +1,4 @@
+Contact: mailto:helloculttales@gmail.com
+Expires: 2027-12-10T00:00:00.000Z
+Preferred-Languages: en
+Canonical: https://www.culttales.com/.well-known/security.txt
